@@ -4,42 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard</title>
+    <!-- Normalize CSS -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     
     <div class="dashboard">
-        <div class="header">
-            <div class="header-one">
-                <svg height="16" width="16" color="blue">
-                    <rect width="16" height="16" fill="blue" />
-                </svg>
-                <input type="search" placeholder="Search...">
-                <svg height="16" width="16" color="blue">
-                    <rect width="16" height="16" fill="blue" />
-                </svg>
-                <button><img></button>
-                <h3>Ian</h3>
-            </div>
-
-            <div class="header-two">
-                <button><img></button>
-                <div class="username-greeting">
-                    <h4>Hi There,</h4>
-                    <h2>Ian</h2>
-                </div>
-                <button>New</button>
-                <button>Upload</button>
-                <button>Share</button>
-            </div>
-
-        </div>
-
-
 
         <div class="side_nav">
-            <h2>Dashboard</h2>
-            <ul>
+            <div class="dashboard-title">
+                <img src="Assets/view-dashboard.svg">
+                <h2>Dashboard</h2>
+            </div>
+            
+            <ul class="nav-links">
                 <li> <a href="home">Home</a></li>
                 <li> <a href="home">Profile</a></li>
                 <li> <a href="home">Messages</a></li>
@@ -53,10 +33,53 @@
             </ul>
         </div>
 
+
+        <div class="header">
+            <div class="header-one">
+                
+                <div class="search">
+                    <svg height="16" width="16" color="blue">
+                        <rect width="16" height="16" fill="blue" />
+                    </svg>
+                    <input type="search" placeholder="Search...">
+                </div>
+
+
+                <div class="shortcut">
+                    <svg height="16" width="16" color="blue">
+                        <rect width="16" height="16" fill="blue" />
+                    </svg>
+                    <button style="height: 30px; width: 30px;"><img></button>
+                    <h3>Ian</h3>
+                </div>
+            </div>
+
+            <div class="header-two">
+                <div class="user-profile">
+                    <button><img></button>
+                    <div class="username-greeting">
+                        <h4>Hi There,</h4>
+                        <h2>Ian</h2>
+                    </div>
+                </div>  
+
+
+                <div class="header-buttons">
+                    <button>New</button>
+                    <button>Upload</button>
+                    <button>Share</button>
+                </div>
+            </div>
+        </div>
+
+
         <div class="body">
             <div class="projects"></div>
-            <div class="announcements"></div>
-            <div class="trending"></div>
+
+            <div class="body-right">
+                <div class="announcements"></div>
+                <div class="trending"></div>
+            </div>
         </div>
 
     </div>
